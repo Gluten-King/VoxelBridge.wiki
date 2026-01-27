@@ -27,17 +27,19 @@ VoxelBridge is a **client-side** mod. It is not required on the server.
 
 ### Incompatible Mods
 Avoid using with the following mods as they may modify the rendering pipeline and cause errors with tint or texture extraction:
-*   Sodium / Embeddium
-*   Iris / Oculus
-*   OptiFine
+*   **Sodium** / **Embeddium**
+*   **Iris** / **Oculus**
+*   **OptiFine**
 
-And Cerate (which has build-in rendering pipeline through Flywheel) is currently not supported (many entities/blocks cannot be exported).
+And **Cerate** (which bypasses the vanilla rendering pipeline through **Flywheel**) is currently not supported (some entities/blocks cannot be exported).
 
 
+### Compatible Mods and Features
 
-### PBR & CTM
+
+*   **Yuushya Townscape** and **Yuushya Modelling**: Supported (Entity blocks).
 *   **Connected Textures**: Supported (currently Continuity only).
-*   **PBR**: Supported (currently LabPBR standard only).
-> [!NOTE]
-> About LabPBR standard, find more on [LabPBR Material Standard - shaderLABS](https://github.com/shaderLABS/LabPBR/wiki/Spec)
+*   **PBR Textures**: Supported (currently LabPBR standard only).
 
+> [!NOTE]
+> [LabPBR Material Standard - shaderLABS](https://github.com/shaderLABS/LabPBR/wiki/Spec)
