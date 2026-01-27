@@ -1,6 +1,6 @@
 # Settings
 
-VoxelBridge settings are available in the in-game configuration screen and can also be changed through commands. Settings are grouped below by category and aligned with the in-game labels.
+VoxelBridge settings are available in the in-game configuration screen (open through `Numpad 8` by default or mod menu) and can also be changed through commands. Settings are grouped below by category and aligned with the in-game labels.
 
 > [!NOTE]
 > Settings are saved and persist between sessions. Commands update the same saved settings, so export settings should be checked before each export.
@@ -58,13 +58,13 @@ VoxelBridge settings are available in the in-game configuration screen and can a
 ### Collapse Double-Sided
 - **UI Label**: `Collapse Double-Sided`
 - **Default**: `On`
-- **Description**: Collapses back-to-back faces for certain blocks to reduce mesh size. Z-fighting and self-intersection can be reduced.
+- **Description**: Collapses back-to-back faces for certain blocks to reduce mesh size, reducing Z-fighting and self-intersection.
 - **Commands**: `/voxelbridge collapseDoubleSided <on|off>`
 
 ### Nonsolid Culling
 - **UI Label**: `Nonsolid Culling`
 - **Default**: `On`
-- **Description**: Removes nonsolid faces fully covered by solid neighbors; when disabled, faces are inset instead. Z-fighting can be reduced.
+- **Description**: Removes nonsolid faces fully covered by solid neighbors; when disabled, faces are inset instead, reducing Z-fighting and self-intersection.
 - **Commands**: `/voxelbridge nonsolidCulling <on|off>`
 
 ## Texture Packing
