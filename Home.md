@@ -40,4 +40,4 @@ Avoid using with the following mods as they may modify the rendering pipeline an
 
 **LabPBR Details**
 The mod exports LabPBR's raw format (channel-packed properties in `_n` and `_s` textures). If `decodePBR` is disabled, you must manually discard these channels in your DCC software.
-Reference: [LabPBR Material Standard - shaderLABS](https://github.com/shaderLABS/LabPBR/wiki/Spec)
+Reference: [LabPBR Material Standard - shaderLABS](https://shaderlabs.org/wiki/LabPBR_Material_Standard)
