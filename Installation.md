@@ -3,7 +3,7 @@
 VoxelBridge is a **client-side** mod. It is not required on the server.
 
 > [!WARNING]
-> **Cloth Config API** is a **required dependency** for all platforms. The game will crash or fail to launch without it.
+> **Cloth Config API** is a **required dependency** on all supported platforms. The game will crash or fail to launch without it.
 
 ## Requirements
 
@@ -13,8 +13,8 @@ VoxelBridge is a **client-side** mod. It is not required on the server.
     *   **NeoForge**
     *   **Fabric**
 *   **Dependencies**:
-    *   **Cloth Config API** (Required for both NeoForge and Fabric)
-    *   **Fabric API** (Required for Fabric only)
+    *   **Cloth Config API** (Required on both NeoForge and Fabric loader)
+    *   **Fabric API** (Required on Fabric only)
 
 ## Installing
 
