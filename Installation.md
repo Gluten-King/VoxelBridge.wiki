@@ -39,5 +39,5 @@ And Cerate (which has build-in rendering pipeline through Flywheel) is currently
 *   **Connected Textures**: Supported (currently Continuity only).
 *   **PBR**: Supported (currently LabPBR standard only).
 > [!NOTE]
-> About labPBR standard, find more on [LabPBR Material Standard - shaderLABS](https://github.com/shaderLABS/LabPBR/wiki/Spec)
+> About LabPBR standard, find more on [LabPBR Material Standard - shaderLABS](https://github.com/shaderLABS/LabPBR/wiki/Spec)
 
