@@ -77,7 +77,7 @@ VoxelBridge settings are available in the in-game configuration screen (open thr
 
 ### Atlas Size
 - **UI Label**: `Atlas Size`
-- **Default**: `8192x8192 (Maximum)`
+- **Default**: `8192 px`
 - **Description**: Sets the size of each atlas tile in pixels. Larger values allow larger source textures to fit without downscaling.
 - **Commands**: `/voxelbridge atlasSize <128|256|512|1024|2048|4096|8192>`
 
