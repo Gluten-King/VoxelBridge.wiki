@@ -4,7 +4,7 @@ The basic workflow is selecte a region and set exporting arguments then export s
 
 ## Controls (Hotkeys)
 
-VoxelBridge supports **hotkeys** (**Numpad** by default) for quick operations. Hotkeys can be rebind through **Options > Key Binds** menu under the "VoxelBridge" category.
+VoxelBridge supports **hotkeys** for quick operations. Hotkeys can be rebind through **Options > Key Binds** menu under the "VoxelBridge" category.
 
 | Action | Default Key | Description |
 | :--- | :--- | :--- |
@@ -30,26 +30,27 @@ Useful for selecting a specific coordinate or in Survival mode.
     *   `/voxelbridge pos2` (Sets Pos2 to the block aimed at)
     
 *   **Set Specific Coordinates**:
-    *   `/voxelbridge pos1 X Y Z`
-    *   `/voxelbridge pos2 X Y Z`
+    *   `/voxelbridge pos1 <x> <y> <z>`
+    *   `/voxelbridge pos2 <x> <y> <z>`
 
 *   **Relative Coordinates**:
     *   Supports vanilla-style relative coordinates (`~`).
     *   `/voxelbridge pos1 ~ ~ ~` (Sets Pos1 to player's current position)
+    *   `/voxelbridge pos2 ~ ~ ~` (Sets Pos2 to player's current position)
 
 ## Exporting
 
 Once a selection is defined
 1.  run `/voxelbridge info` to confirm current exporting settings.
 2.  Press `Numpad 5` (or run `/voxelbridge export`).
-3.  Wait for the "Export complete" message.
+3.  Wait for exporting complete"
 
 ### Output Location
-Exported files are saved in the game's folder (e.g., `.minecraft/versions/<`):
+Exported files are saved in the game's folder (e.g., `<game_directory>/`):
 
 `export/<YYYY-MM-DD_HH-MM-SS>/gltf/`
 
 Inside this folder, you will find:
-*   `scene.gltf` (The 3D model)
-*   `scene.bin` (Geometry data)
-*   `textures/` (Atlases and tint maps)
+*   `<region>.gltf` (gltf head file)
+*   `<region>.bin` (Binary geometry)
+*   `textures/` (Atlases and colormaps)
