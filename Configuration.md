@@ -5,6 +5,9 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 > [!NOTE]
 > The config file is located at `<game_directory>/config/voxelbridge.json` and is updated automatically when settings are changed.
 
+> [!NOTE]
+> Settings are saved and persist between sessions. Export settings should be checked before each export.
+
 ## General
 
 ### Coordinate Mode
@@ -13,7 +16,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **UI Label**: `Coordinate Mode`
 - **Default**: `CENTERED`
 - **Description**: Determines whether the exported model is centered at the origin or keeps world coordinates.
-- **Commands**: `/voxelbridge coords centered`, `/voxelbridge coords world`
+- **Commands**: `/voxelbridge coords <centered|world>`
 
 ### Color Mode
 - **Key**: `colorMode`
@@ -24,7 +27,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
   - `BOTH`: vertex colors + colormap
   - `COLORMAP`: colormap only
   - `VERTEX_COLOR`: vertex colors only
-- **Commands**: `/voxelbridge colorMode both`, `/voxelbridge colorMode colormap`, `/voxelbridge colorMode vertexcolor`
+- **Commands**: `/voxelbridge colorMode <both|colormap|vertexcolor>`
 
 ### Vanilla Random Transform
 - **Key**: `vanillaRandomTransformEnabled`
@@ -32,7 +35,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **UI Label**: `Vanilla Random Transform`
 - **Default**: `true`
 - **Description**: Enables vanilla random offsets/rotations for blocks that use randomized models.
-- **Commands**: `/voxelbridge randomModel on`, `/voxelbridge randomModel off`
+- **Commands**: `/voxelbridge randomModel <on|off>`
 
 ### Export Animated Textures
 - **Key**: `animationEnabled`
@@ -40,7 +43,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **UI Label**: `Export Animated Textures`
 - **Default**: `false`
 - **Description**: Exports animated textures defined by `.mcmeta` as frame sequences.
-- **Commands**: `/voxelbridge animation on`, `/voxelbridge animation off`
+- **Commands**: `/voxelbridge animation <on|off>`
 
 ### Fill Cave (Dark cave_air)
 - **Key**: `fillCaveEnabled`
@@ -48,27 +51,29 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **UI Label**: `Fill Cave`
 - **Default**: `false`
 - **Description**: Treats dark `cave_air` (skylight = 0) as solid for culling. Exported meshes may be simplified in dark cave regions.
-- **Commands**: `/voxelbridge fillCave on`, `/voxelbridge fillCave off`
+- **Commands**: `/voxelbridge fillCave <on|off>`
 
 > [!NOTE]
 > Full sealing of all caves is not guaranteed with this option.
+
 ### LabPBR Decode
 - **Key**: `pbrDecodeEnabled`
 - **UI Key**: `config.voxelbridge.decodePBR`
 - **UI Label**: `Decode LabPBR`
 - **Default**: `false`
 - **Description**: Decodes LabPBR maps and converts them to standard PBR channels from `_n/_s` textures.
-- **Commands**: `/voxelbridge decodePBR on`, `/voxelbridge decodePBR off`
+- **Commands**: `/voxelbridge decodePBR <on|off>`
 
 > [!NOTE]
 > Export time may increase when this option is enabled, especially with large atlas sizes.
+
 ### Logging
 - **Key**: `loggingEnabled`
 - **UI Key**: `config.voxelbridge.logging`
 - **UI Label**: `Logging`
 - **Default**: `false`
 - **Description**: Enables VoxelBridge logging output.
-- **Commands**: `/voxelbridge log on`, `/voxelbridge log off`
+- **Commands**: `/voxelbridge log <on|off>`
 
 ### Collapse Double-Sided
 - **Key**: `exportDoubleSidedEnabled`
@@ -76,7 +81,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **UI Label**: `Collapse Double-Sided`
 - **Default**: `true`
 - **Description**: Collapses back-to-back faces for certain blocks to reduce mesh size. Z-fighting and self-intersection can be reduced.
-- **Commands**: `/voxelbridge collapseDoubleSided on`, `/voxelbridge collapseDoubleSided off`
+- **Commands**: `/voxelbridge collapseDoubleSided <on|off>`
 
 ### Nonsolid Culling
 - **Key**: `nonsolidCullingEnabled`
@@ -84,7 +89,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **UI Label**: `Nonsolid Culling`
 - **Default**: `true`
 - **Description**: Removes nonsolid faces fully covered by solid neighbors; when disabled, faces are inset instead. Z-fighting can be reduced.
-- **Commands**: `/voxelbridge nonsolidCulling on`, `/voxelbridge nonsolidCulling off`
+- **Commands**: `/voxelbridge nonsolidCulling <on|off>`
 
 ## Texture Packing
 
@@ -96,7 +101,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **Description**: Chooses between individual textures and packed UDIM atlases.
   - `INDIVIDUAL`: one texture per sprite
   - `ATLAS`: pack into UDIM tiles
-- **Commands**: `/voxelbridge texturePacking individual`, `/voxelbridge texturePacking atlas`
+- **Commands**: `/voxelbridge texturePacking <individual|atlas>`
 
 ### Atlas Size
 - **Key**: `atlasSize`
@@ -104,10 +109,11 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **UI Label**: `Atlas Size`
 - **Default**: `8192`
 - **Description**: Size of each atlas tile in pixels. Larger values allow larger source textures to fit without downscaling.
-- **Commands**: `/voxelbridge atlasSize 128|256|512|1024|2048|4096|8192`
+- **Commands**: `/voxelbridge atlasSize <128|256|512|1024|2048|4096|8192>`
 
 > [!WARNING]
 > The atlas size must be larger than the largest single texture in the selection.
+
 ### Atlas Padding
 - **Key**: `atlasPadding`
 - **UI Key**: `config.voxelbridge.texturePadding`
@@ -130,7 +136,7 @@ VoxelBridge configuration is stored in a JSON file and exposed through the in-ga
 - **Commands**: `/voxelbridge threads <count>`
 
 > [!NOTE]
-> The command currently accepts `1`–`32`. Values above that range can still be stored in the config file (up to `128`).
+> The command currently accepts `1`–`32`. Higher values can be configured through the config screen or config file (up to `128`).
 
 ## Legacy Keys
 
