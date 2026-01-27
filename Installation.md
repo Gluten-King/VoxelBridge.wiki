@@ -39,7 +39,8 @@ And **Cerate** (which bypasses the vanilla rendering pipeline through **Flywheel
 
 *   **Yuushya Townscape** and **Yuushya Modelling**: Supported (Entity blocks).
 *   **Connected Textures**: Supported (currently Continuity only).
-*   **PBR Textures**: Supported (currently LabPBR standard only).
+*   **PBR Textures**: Supported (currently LabPBR Standard only).
 
 > [!NOTE]
+> About LabPBR Srandard
 > [LabPBR Material Standard - shaderLABS](https://github.com/shaderLABS/LabPBR/wiki/Spec)
