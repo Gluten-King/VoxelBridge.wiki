@@ -53,5 +53,6 @@ VoxelBridge can export a colormap (biome tint) as a separate texture and UV chan
 - Verify that the colormap texture uses the secondary UV set (`UVMap.001`).
 - Confirm that the correct color mode was used during export.
 
-### Some faces is black in Cycles
-- Try `Edit Mode` > `Vertex` > `Merge Vertices` > `By Distance`
+### Some faces are black in Cycles render
+- Turn on `Collapse Double-Sided` and `Nonsolid Culling`.
+- Try `Edit Mode` > `Vertex` > `Merge Vertices` > `By Distance`.
