@@ -2,5 +2,6 @@
 - [[Installation]]
 - [[Usage]]
 - [[Settings]]
+- [[Import]]
 - [[Configuration]]
 - [[Commands]]
