@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Build]]
 - [[Installation]]
 - [[Usage]]
 - [[Settings]]
